@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136983678382",
+    "project_id": "andon-system-project",
+    "storage_bucket": "andon-system-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136983678382:android:e14da5d33cd8ad6be84c3f",
+        "android_client_info": {
+          "package_name": "com.leoni.andon_system_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3xKvKqcyMnO9QV9xE3bdhqPdGt7_dzr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
